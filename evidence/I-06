@@ -1,0 +1,38 @@
+I-06: Mr. Faizan, IT Head, Swera Textiles
+
+Interviewer: Usman | Date: 5 Dec 2026 | Mode: Teams call | Length: ~30 min
+
+What are the most common weaknesses you see in home or small-office IoT devices?
+Honestly, it's the boring things. Default passwords that nobody changes, firmware that's two years old, and devices talking over plain HTTP. After that, services exposed to the internet that don't need to be, and cloud accounts with weak login. And almost nobody keeps logs, so when something happens you can't prove anything.
+
+How many failed logins before lockout?
+We use five attempts and then a lockout for around fifteen minutes. If it keeps happening, the delay should grow. It's also what NIST suggests, throttling rather than permanent lock, because permanent lock lets an attacker lock out the real user.
+
+Idle session timeout?
+Fifteen minutes is reasonable for an app like this. But for something like unlocking a door, I'd ask for re-authentication every time, whatever the session says.
+
+Is MFA realistic for non-technical users?
+It is, if you don't make it painful. An authenticator app or a push approval works better than people expect. SMS is weaker, but I'd still allow it as a fallback, because a weak second factor is better than none. Passkeys are where things are going, but I wouldn't depend on them yet.
+
+Expected encryption?
+In transit, TLS 1.2 at minimum, 1.3 if the devices support it. At rest, AES-256, and passwords hashed with something like bcrypt or Argon2, never stored plain. Sounds basic, but we still find it done wrong.
+
+How do you verify firmware updates?
+The update should be digitally signed, and the device itself should check the signature before installing. A published SHA-256 hash helps for manual checks. If it's unsigned, the device should refuse it.
+
+How do you stop replayed sensor messages?
+Put a timestamp and a one-time number, a nonce, in every message. The server rejects anything older than about thirty seconds or any nonce it has already seen. Someone recording a "door unlock" message can't just play it back later.
+
+Tamper-evident audit logs?
+Append-only, and each entry carries a hash of the previous one, so changing an old line breaks the chain. Also limit who can write to it, and keep a copy somewhere separate.
+
+Acceptable alert delay?
+For critical alerts, around ten seconds. If it fails, retry, and after about a minute fall back to SMS or a second contact. Otherwise you have an alert system that fails silently, which is worse than none.
+
+What happens to a guest account at expiry?
+It's disabled automatically at the end time, tokens and live sessions are killed immediately, and the history stays in the log. Don't delete the history.
+
+Which standards would you follow?
+ETSI EN 303 645 for consumer IoT. That covers no default passwords, updates, secure communication, and a way to report vulnerabilities. And OWASP ASVS for authentication, sessions and logging.
+
+Notes: Lockout is 5 attempts and 15 min. Idle timeout is 15 min with re-authentication for door unlock. TLS 1.2+ and AES-256. Replay window is 30 s with a nonce. Critical alert within 10 s, with fallback at 60 s. Cite as I-06.

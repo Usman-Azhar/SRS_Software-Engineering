@@ -1,0 +1,29 @@
+I-02: Homeowner, 28, lives alone in a flat
+
+Interviewer: Maheen | Date: 2 Dec 2026 | Mode: Phone | Length: ~15 min
+
+Devices and setup?
+Just a smart plug, a door sensor, and one camera. I set them up myself, it took like an hour because the camera app kept crashing.
+
+Ever worried about safety?
+Not really... though I use the same password for pretty much everything, so maybe I should be. Now that you ask, yeah.
+
+Alerts you didn't understand?
+Not confusing exactly, but too many. Motion alerts at 3 a.m. and it was my neighbour's cat on the balcony. Now I just swipe them away without reading, which is probably dangerous.
+
+Who else uses them?
+Only me. My sister has the app in case something happens when I'm travelling.
+
+Guests or helpers?
+The landlord sometimes comes for repairs. I'd want him to get access for a couple of hours and then it just stops. I don't want to remember to remove him.
+
+If hacked, how would you find out?
+A text message. I miss app notifications all the time because my phone is always on silent.
+
+One screen?
+Door open or closed, and what happened recently.
+
+Scenario, guest overstays: Access should just end at the time I set. No arguing.
+Scenario, nobody answers a serious alert: It should try my sister next.
+
+Notes: Alert fatigue is real, so low-priority alerts should be separated from serious ones. Time-limited guest access is wanted. A backup contact is needed. SMS preferred over app push.

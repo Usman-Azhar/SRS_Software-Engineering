@@ -1,0 +1,29 @@
+I-03: Homeowner, 52, house with a tenant upstairs
+
+Interviewer: Maheen | Date: 3 Dec 2026 | Mode: In person | Length: ~25 min
+
+Devices and setup?
+There's a camera at the gate, a smart lock on the main door, and the router has a guest network. My nephew put it all in. He studies computers, so I let him.
+
+Ever worried about safety?
+Yes, actually. My nephew checked the router one day and the admin password was still the one printed on the sticker. Admin, admin kind of thing. He was quite upset with me. I didn't know that mattered.
+
+Alerts you didn't understand?
+It said "firmware update available." I didn't press it. I didn't know if it was real or some trick, you hear about these fake messages.
+
+Who else uses them?
+My wife, and the tenant upstairs. And no, he shouldn't see my cameras. That's my house, he's just renting.
+
+Guests or helpers?
+The tenant has his own code. When he leaves I want to remove it quickly. Last time it took days because my nephew was busy.
+
+If hacked?
+A loud alert on my phone, and some kind of record of what was changed. Who did what.
+
+One screen?
+Which devices are online, and anything that looks strange.
+
+Scenario, unknown device on Wi-Fi: Warn me and let me cut it off.
+Scenario, stolen phone: Lock the account until I prove it's me again.
+
+Notes: The owner and tenant need separate permissions. Default passwords are a recurring problem. Users hesitate over update prompts because they can't tell if they're genuine. Quick revocation of a user's access is wanted.

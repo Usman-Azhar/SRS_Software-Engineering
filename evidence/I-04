@@ -1,0 +1,29 @@
+I-04: Homeowner, 67, retired, non-technical
+
+Interviewer: Youraj | Date: 3 Dec 2026 | Mode: In person | Length: ~20 min
+
+Devices and setup?
+A doorbell with a camera and the smart lock. My son installed them when he visited.
+
+Ever worried about safety?
+My worry is more that I press the wrong thing and lock myself out. Then I'm standing outside my own door.
+
+Alerts you didn't understand?
+Most of them, to be honest. The writing is small and half the words are English technical words. I just show it to my son.
+
+Who else uses them?
+My son and his wife. They can see everything, that's fine with me.
+
+Guests or helpers?
+A caretaker comes in the mornings. My son gives him the code, I don't handle that.
+
+If hacked?
+Call my son. Or call me. A message I may not read properly.
+
+One screen?
+A big green sign if everything is fine, and a red one if there is a problem. Nothing else.
+
+Scenario, nobody answers a serious alert: It should call my son.
+Scenario, stolen phone: I don't know what to do there. My son would have to handle it.
+
+Notes: Needs large text, a simple status view, and very few steps. A trusted family member should be able to act on the elder's behalf. Escalation to another contact is important. Voice call preferred over text.

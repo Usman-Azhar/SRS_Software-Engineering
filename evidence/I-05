@@ -1,0 +1,29 @@
+I-05: Homeowner, 38, works from home, many devices
+
+Interviewer: Youraj | Date: 4 Dec 2026 | Mode: Phone | Length: ~20 min
+
+Devices and setup?
+Around ten. Cameras, a lock, a few plugs, thermostat, some motion sensors. I set up everything myself, so I'm basically the admin of my own house.
+
+Ever worried about safety?
+Yes. I read somewhere that cheap cameras get indexed on public search engines, so I switched off remote viewing on one of them. It's annoying, but I felt better.
+
+Alerts you didn't understand?
+I get "failed login attempt" emails but they don't say where it came from or what time exactly. So I can't tell if it's me mistyping or someone else.
+
+Who else uses them?
+My partner. Both of us should lock and unlock, but only I should add or remove devices. Otherwise things get messy.
+
+Guests or helpers?
+The dog walker has a temporary code. Ideally it works only between 12 and 2, and not on Sundays.
+
+If hacked?
+Instantly, and then I want a log. Which device, what time, what action. I'd actually go through it.
+
+One screen?
+A list of devices with their status, last-seen time, and recent events.
+
+Scenario, guest overstays: The code expires automatically and it's written in the log.
+Scenario, unknown device on Wi-Fi: Mark it unknown until I approve it.
+
+Notes: Wants a detailed audit log (who, what, when, which device). Wants scheduled guest windows. Wants new devices approved before they join. Login alerts should include time and location.
