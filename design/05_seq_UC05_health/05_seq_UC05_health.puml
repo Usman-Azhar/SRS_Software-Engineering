@@ -1,0 +1,42 @@
+@startuml
+title UC-05 Run a device security health check
+skinparam sequenceMessageAlign left
+
+actor Homeowner
+participant "Web/Mobile App" as App
+participant "Device Manager" as DM
+participant "Hub and IoT Device" as Dev
+participant "Firmware Source" as FW
+participant "Audit Log Service" as Audit
+database "Database" as DB
+
+Homeowner -> App : selectRunHealthCheck
+App -> DM : runHealthCheck(deviceIds)
+
+loop for each selected device
+  DM -> Dev : checkReachable
+  alt device reachable
+    DM -> Dev : testDefaultCredentials
+    note right of Dev : FR-20
+    DM -> FW : getLatestFirmware(model)
+    alt firmware source answers
+      FW --> DM : latestVersion
+      note right of FW : FR-21
+    else firmware source does not answer
+      DM -> DM : markFirmwareNotChecked
+    end
+    DM -> Dev : scanPorts
+    note right of Dev : FR-22
+    DM -> DM : assignRiskAndFix
+    note right of DM : FR-20, FR-21, FR-22
+  else device not reachable
+    DM -> DM : markNotChecked
+  end
+end
+
+DM -> DB : storeHealthCheckResult
+DM -> Audit : writeAuditEntry
+note right of Audit : FR-26
+DM --> App : returnResults
+App --> Homeowner : showResults
+@enduml
