@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-08T08:52:41.000Z" agent="draw.io" version="24.7.17" type="device">
+  <diagram name="Use case diagram" id="usecase">
+    <mxGraphModel dx="1100" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="780" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" value="Smart-Home Security Monitor"
+                style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=center;fontSize=12;fontStyle=1;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="150" y="40" width="460" height="780" as="geometry" />
+        </mxCell>
+        <mxCell id="uc08" value="&lt;b&gt;UC-08&lt;/b&gt;&lt;br&gt;Arm or disarm and send a remote command"
+                style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;spacingTop=-1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="43" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="uc01" value="&lt;b&gt;UC-01&lt;/b&gt;&lt;br&gt;Register and log in with MFA"
+                style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;spacingTop=-1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="121" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="uc07" value="&lt;b&gt;UC-07&lt;/b&gt;&lt;br&gt;Receive, acknowledge and escalate an alert"
+                style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;spacingTop=-1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="199" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="uc06" value="&lt;b&gt;UC-06&lt;/b&gt;&lt;br&gt;Detect suspicious behaviour with rules"
+                style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;spacingTop=-1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="277" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="uc02" value="&lt;b&gt;UC-02&lt;/b&gt;&lt;br&gt;Manage users and roles"
+                style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;spacingTop=-1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="355" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="uc10" value="&lt;b&gt;UC-10&lt;/b&gt;&lt;br&gt;Grant and end guest access"
+                style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;spacingTop=-1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="433" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="uc03" value="&lt;b&gt;UC-03&lt;/b&gt;&lt;br&gt;Register or discover a device"
+                style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;spacingTop=-1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="511" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="uc04" value="&lt;b&gt;UC-04&lt;/b&gt;&lt;br&gt;Monitor device and sensor events"
+                style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;spacingTop=-1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="589" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="uc05" value="&lt;b&gt;UC-05&lt;/b&gt;&lt;br&gt;Run a device security health check"
+                style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;spacingTop=-1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="667" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="uc09" value="&lt;b&gt;UC-09&lt;/b&gt;&lt;br&gt;View audit log and manage privacy"
+                style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;spacingTop=-1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="745" width="300" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="a_home" value="Homeowner"
+                style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="62" y="448" width="36" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a_house" value="Household member"
+                style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="62" y="258" width="36" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a_guest" value="Guest or caretaker"
+                style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="62" y="116" width="36" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="box_auth" value="Authentication&lt;br&gt;service"
+                style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="625" y="87" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="box_gw" value="Notification&lt;br&gt;gateway"
+                style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="625" y="201" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="box_iot" value="IoT devices&lt;br&gt;and hub"
+                style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="625" y="591" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_0" edge="1" parent="1" source="a_home" target="uc08"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_1" edge="1" parent="1" source="a_home" target="uc01"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_2" edge="1" parent="1" source="a_home" target="uc07"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_3" edge="1" parent="1" source="a_home" target="uc06"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_4" edge="1" parent="1" source="a_home" target="uc02"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_5" edge="1" parent="1" source="a_home" target="uc10"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_6" edge="1" parent="1" source="a_home" target="uc03"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_7" edge="1" parent="1" source="a_home" target="uc04"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_8" edge="1" parent="1" source="a_home" target="uc05"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_9" edge="1" parent="1" source="a_home" target="uc09"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_10" edge="1" parent="1" source="a_house" target="uc08"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_11" edge="1" parent="1" source="a_house" target="uc01"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_12" edge="1" parent="1" source="a_house" target="uc07"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_13" edge="1" parent="1" source="a_guest" target="uc01"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_14" edge="1" parent="1" source="box_auth" target="uc01"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_15" edge="1" parent="1" source="box_gw" target="uc01"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_16" edge="1" parent="1" source="box_gw" target="uc07"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_17" edge="1" parent="1" source="box_iot" target="uc08"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_18" edge="1" parent="1" source="box_iot" target="uc06"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_19" edge="1" parent="1" source="box_iot" target="uc03"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_20" edge="1" parent="1" source="box_iot" target="uc04"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_assoc_21" edge="1" parent="1" source="box_iot" target="uc05"
+                style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rel_0" value="&#171;include&#187;" edge="1" parent="1" source="uc08" target="uc01"
+                style="endArrow=open;endSize=6;dashed=1;html=1;strokeColor=#000000;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rel_1" value="&#171;include&#187;" edge="1" parent="1" source="uc07" target="uc01"
+                style="endArrow=open;endSize=6;dashed=1;html=1;strokeColor=#000000;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=0.5;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rel_2" value="&#171;extend&#187;" edge="1" parent="1" source="uc10" target="uc02"
+                style="endArrow=open;endSize=6;dashed=1;html=1;strokeColor=#000000;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=0.5;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
