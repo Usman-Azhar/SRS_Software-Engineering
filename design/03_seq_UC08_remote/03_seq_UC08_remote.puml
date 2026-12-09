@@ -1,0 +1,53 @@
+@startuml
+title UC-08 Arm or disarm and send a remote command
+skinparam sequenceMessageAlign left
+
+actor User
+participant "Web/Mobile App" as App
+participant "Authentication Service" as Auth
+participant "Hub" as Hub
+participant "Door Lock" as Lock
+participant "Audit Log Service" as Audit
+
+User -> App : selectAction(lock or unlock, device)
+App -> Auth : checkRole(user, action)
+
+alt role not permitted
+  Auth --> App : notPermitted
+  App --> User : showReason
+else role permitted
+  App -> User : requestPasswordAndConfirmation
+  User -> App : password and confirmation
+  App -> Auth : reAuthenticate(password)
+  note right of Auth : FR-09, FR-29
+
+  alt re-authentication fails
+    Auth --> App : failed
+    App --> User : commandCancelled
+  else re-authenticated
+    Auth --> App : allowed
+    App -> Hub : sendCommand(action) over TLS
+    note right of Hub : NFR-03
+
+    alt hub does not answer within 10 s
+      App -> App : markResultUnknown
+      App --> User : show "not confirmed, check the door"
+    else hub answers
+      Hub -> Lock : lock() or unlock()
+
+      alt lock is offline
+        Lock --> Hub : no response
+        Hub --> App : deviceOffline
+        App --> User : showOffline
+      else lock acknowledges
+        Lock --> Hub : done
+        Hub --> App : commandResult(locked)
+        App --> User : updateDashboard
+      end
+    end
+  end
+end
+
+App -> Audit : writeAuditEntry(action, result)
+note right of Audit : FR-09, FR-29
+@enduml

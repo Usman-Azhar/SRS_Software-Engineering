@@ -1,0 +1,48 @@
+@startuml
+title UC-01 Register and log in with MFA: sign-in path
+skinparam sequenceMessageAlign left
+
+actor User
+participant "Web/Mobile App" as App
+participant "Authentication Service" as Auth
+participant "Notification Gateway" as Gateway
+participant "Audit Log Service" as Audit
+
+User -> App : submitPassword(email, password)
+App -> Auth : verifyPassword(email, password)
+note right of Auth : FR-01
+
+alt wrong password
+  Auth --> App : rejectCredentials
+  App --> User : showError and count the attempt
+  note right of Auth : A3, NFR-01 counts the failure
+else five failures in a row
+  Auth -> Auth : lockAccount(15 minutes)
+  Auth --> App : accountLocked
+  App --> User : showLockoutTime
+  note right of Auth : NFR-01
+else password accepted
+  Auth --> App : challengeToken
+  App -> Auth : requestSecondFactor(challengeToken)
+  Auth -> Gateway : sendOneTimeCode
+  note right of Gateway : FR-02
+  Gateway --> User : deliver code by SMS or push
+  User -> App : enterMfaCode(code)
+  App -> Auth : verifyMfaCode(challengeToken, code)
+  note right of Auth : FR-02
+
+  alt wrong code
+    Auth --> App : rejectCode
+    App --> User : showError and ask again
+    note right of Auth : A4
+  else code accepted
+    Auth -> Auth : createSession
+    Auth --> App : sessionToken
+    App -> Gateway : sendLoginAlert(device, location)
+    note right of Gateway : FR-03
+    App -> Audit : writeAuditEntry("signed in")
+    note right of Audit : FR-02, FR-03
+    App --> User : showDashboard
+  end
+end
+@enduml

@@ -1,0 +1,39 @@
+@startuml
+title UC-07 Receive, acknowledge and escalate an alert
+skinparam sequenceMessageAlign left
+
+participant "Rule Engine" as Rule
+participant "Alert Service" as Alert
+participant "Notification Gateway" as Gateway
+actor "User or backup contact" as User
+participant "Audit Log Service" as Audit
+
+Rule -> Alert : createAlert(event, severity)
+note right of Alert : FR-05
+
+Alert -> Alert : buildPlainText(device, event, nextAction)
+note right of Alert : FR-30
+
+Alert -> Gateway : sendToChannel(channel)
+note right of Gateway : FR-06
+Gateway --> User : deliver alert
+
+alt delivery fails
+  Alert -> Gateway : retry (twice)
+  Gateway --> Alert : still failing
+  Alert -> Gateway : fallBackToAnotherChannel after 60 s
+  note right of Gateway : FR-31
+end
+
+alt no acknowledgement within 60 s
+  Alert -> Gateway : escalateToBackupContact
+  note right of Gateway : FR-07
+  Gateway --> User : notify backup contact
+else user acknowledges
+  User -> Alert : acknowledge(alertId)
+  Alert -> Alert : stopEscalationTimer
+end
+
+Alert -> Audit : writeAuditEntry(alert outcome)
+note right of Audit : FR-05, FR-07
+@enduml
